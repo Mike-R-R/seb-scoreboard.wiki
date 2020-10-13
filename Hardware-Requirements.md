@@ -1,4 +1,4 @@
-# Hardware Requirements
+# What is required?
 
 The scoreboard consists of 4 main hardware components.
   
