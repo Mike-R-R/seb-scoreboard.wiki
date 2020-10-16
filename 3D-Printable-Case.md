@@ -7,4 +7,4 @@ The top portion of the case has two cutout windows to connect the power and data
 ![Case Back](https://github.com/Mike-R-R/seb-scoreboard/blob/master/Scoreboard%20Pictures/IMG_20201012_194906__01.jpg)
 
 For the corner screws to hold the case together 8-32 x 3in machine screws with nuts fit perfectly. For mounting the Pi I used M3-0.5 x 20mm screws which required drilling out the holes slightly. If you can find a slightly smaller screw in the 20mm length you may be able to get away without needing to drill out the holes.
-![Side View Pi Access](https://github.com/Mike-R-R/seb-scoreboard/blob/master/Scoreboard%20Pictures/IMG_20201012_194931__01.jpg)1.jpg)
+![Side View Pi Access](https://github.com/Mike-R-R/seb-scoreboard/blob/master/Scoreboard%20Pictures/IMG_20201012_194931__01.jpg)
